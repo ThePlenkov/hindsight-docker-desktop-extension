@@ -18,7 +18,7 @@ COPY backend/ .
 RUN go build -trimpath -ldflags="-s -w" -o /service
 
 # Stage 3: Final extension image
-FROM alpine:3.21
+FROM alpine:3.25
 LABEL org.opencontainers.image.title="Agent Memory" \
       org.opencontainers.image.description="Shared offline memory for AI agents via Hindsight. MCP-first, Docker MCP Gateway compatible." \
       org.opencontainers.image.vendor="agent-memory" \
