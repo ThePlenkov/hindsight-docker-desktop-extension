@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@docker/extension-api-client": "^0.3.4",
+    "@docker/extension-api-client": "^0.4.0",
     "@mui/icons-material": "^5.15.0",
     "@mui/material": "^5.15.0",
     "@emotion/react": "^11.11.0",
