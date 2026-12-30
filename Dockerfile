@@ -9,7 +9,7 @@ COPY ui/ .
 RUN bun run build
 
 # Stage 2: Build Go backend
-FROM golang:1.24-alpine AS backend-builder
+FROM golang:1.27-alpine AS backend-builder
 ENV CGO_ENABLED=0
 WORKDIR /backend
 COPY backend/go.mod backend/go.sum ./
